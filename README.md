@@ -15,7 +15,7 @@
     <a href="mailto:nhathoangbui123@gmail.com">
       <img src="https://img.shields.io/badge/Email-nhathoangbui123%40gmail.com-0891b2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1c1917" alt="Email" />
     </a>
-    <a href="https://linkedin.com/in/">
+    <a href="https://www.linkedin.com/in/nhathoang1510">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0891b2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1c1917" alt="LinkedIn" />
     </a>
   </p>
