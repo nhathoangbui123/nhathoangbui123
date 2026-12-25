@@ -34,6 +34,19 @@
 
 <br />
 
+### 🚀 Featured Projects
+
+| Project | What it is |
+|---|---|
+| [home-energy-monitor-stm32](https://github.com/nhathoangbui123/home-energy-monitor-stm32) | Energy monitor and appliance control with STM32, FreeRTOS, Raspberry Pi and Firebase |
+| [qr-guided-agv-robot](https://github.com/nhathoangbui123/qr-guided-agv-robot) | Self-driving robot guided by QR codes, with a web dashboard |
+| [esp32-lora-firebase](https://github.com/nhathoangbui123/esp32-lora-firebase) | Air quality monitor that sends sensor data over LoRa to Firebase |
+| [esp32-w5500-ethernet](https://github.com/nhathoangbui123/esp32-w5500-ethernet) | Wired Ethernet for the ESP32 with the W5500 chip |
+| [robot-arm-controller-pcb](https://github.com/nhathoangbui123/robot-arm-controller-pcb) | KiCad design of an STM32F411 robot arm controller |
+| [stm32-circleci-build](https://github.com/nhathoangbui123/stm32-circleci-build) | STM32 firmware built automatically with CircleCI and Docker |
+
+<br />
+
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
